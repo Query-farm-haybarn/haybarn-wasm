@@ -34,7 +34,7 @@
         "react-dom": "^18.2.0",
         "react-popper-tooltip": "^4.4.2",
         "react-router-dom": "^6.26.1",
-        "react-virtualized": "9.22.5",
+        "react-virtualized": "10.0.2",
         "xterm": "^5.3.0",
         "xterm-addon-fit": "^0.8.0",
         "xterm-addon-web-links": "^0.9.0",
